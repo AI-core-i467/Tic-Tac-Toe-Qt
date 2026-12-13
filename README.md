@@ -41,9 +41,9 @@ The project was developed as a programming task to practice C++, object-oriented
 
 1. Run "RunGame.bat" file
 2. When prompted, enter the installation paths for:
-   cmake.exe
-   Qt MinGW installation directory (the folder containing bin) for example (C:\Qt\6.12.1\mingw_64)
-   MinGW bin directory (containing g++.exe and mingw32-make.exe) for example (C:\Qt\Tools\mingw1510_64\bin)
+   - cmake.exe
+   - Qt MinGW installation directory (the folder containing bin) for example (C:\Qt\6.12.1\mingw_64)
+   - MinGW bin directory (containing g++.exe and mingw32-make.exe) for example (C:\Qt\Tools\mingw1510_64\bin)
 3. The launcher will configure the project using CMake.
 4. The project will be compiled automatically.
 5.Once compilation succeeds, the game will launch.
